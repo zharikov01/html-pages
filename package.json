@@ -1,0 +1,10 @@
+{
+  "name": "hw_18_11_2026",
+  "version": "1.0",
+  "dependencies": {
+    "lite-server": "^2.6.1"
+  },
+  "scripts": {
+    "start": "lite-server"
+  }
+}
